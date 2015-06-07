@@ -13,4 +13,4 @@ Soo, if you are interested, you can find a short overview of the TaskManager.
 1. Authorization.
 You have to create an account, which will make your notes visible only to you. So nobody would be able to get acces to your personal data (be careful and don't give login/password to other people). Besides, in future it would be able to have synchronized list of notes from multiple devices.
 
-![authorization1](https://www.dropbox.com/s/jfpgbtvolv5zgke/S50607-210347.jpg?dl=0)
+![authorization1](https://www.dropbox.com/s/jfpgbtvolv5zgke/S50607-210347.jpg)
