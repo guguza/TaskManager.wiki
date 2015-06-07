@@ -10,28 +10,28 @@ This app is a good choice for you, if You:
 
 Soo, if you are interested, you can find a short overview of the TaskManager.
 
-1. Authorization.
+**## Authorization**
 You have to create an account, which will make your notes visible only to you. So nobody would be able to get acces to your personal data (be careful and don't give login/password to other people). Besides, in future it would be able to have synchronized list of notes from multiple devices.
 
 ![login](https://pp.vk.me/c629103/v629103046/2e37/s2MixBJupfo.jpg)
 
 ![registration](https://pp.vk.me/c629103/v629103046/2dfb/oyRSsTVAIS0.jpg)
 
-2. After authorization you will see an empty list.
+After authorization you will see an **empty list**.
 
 ![empty](https://pp.vk.me/c629103/v629103046/2e53/GglOHUicFlU.jpg)
 
-3. Choose "+" in the toolbar to add new task. 
+Choose "+" in the toolbar to **add new task**. 
 
 ![new1](https://pp.vk.me/c629103/v629103046/2e23/G64BajXgrOw.jpg)
 
-4. Fill in the fields "Название" and "Текст". Then pick up date and time (choose calendar from the toolbar). After it you can turn on/off the task notification.
+**Fill in** the fields "Название" and "Текст". Then **pick up date and time **(choose calendar from the toolbar). After it you can **turn on/off** the task notification.
 
 ![new3](https://pp.vk.me/c629103/v629103046/2e71/TSpJlbDWqk0.jpg)
 
 ![new2](https://pp.vk.me/c629103/v629103046/2e67/zCMWMDycaXc.jpg)
 
-5. Confirm and you will navigate to the list with the first task! Now you can turn on/off notifications(just click on the alarm. If the task is not actual anymore, you will be informed) or mark your task as done(using checkboxes).
+**Confirm** and you will navigate to the list with the first task! Now you can **turn on/off notifications** (just click on the alarm. If the task is not actual anymore, you will be informed) or **mark your task as done**(using checkboxes).
 
 ![list1](https://pp.vk.me/c629103/v629103046/2e5d/kZHFOmVY1ZQ.jpg)
 
@@ -39,10 +39,10 @@ You have to create an account, which will make your notes visible only to you. S
 
 ![list3](https://pp.vk.me/c629103/v629103046/2e05/MX5llktslGg.jpg)
 
-6. You can delete notes using swipe-to-dismiss on the list item.
+You can **delete notes** using swipe-to-dismiss on the list item.
 
 ![delete](https://pp.vk.me/c629103/v629103046/2e8f/OKpiEV4W_aw.jpg)
 
 ![deleted](https://pp.vk.me/c629103/v629103046/2e85/btd1BuhWh5Q.jpg)
 
-7. Enjoy! :3
+Enjoy! :3
