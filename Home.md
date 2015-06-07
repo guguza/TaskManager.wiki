@@ -17,4 +17,32 @@ You have to create an account, which will make your notes visible only to you. S
 
 ![registration](https://pp.vk.me/c629103/v629103046/2dfb/oyRSsTVAIS0.jpg)
 
+2. After authorization you will see an empty list.
 
+![empty](https://pp.vk.me/c629103/v629103046/2e53/GglOHUicFlU.jpg)
+
+3. Choose "+" in the toolbar to add new task. 
+
+![new1](https://pp.vk.me/c629103/v629103046/2e23/G64BajXgrOw.jpg)
+
+4. Fill in the fields "Название" and "Текст". Then pick up date and time (choose calendar from the toolbar). After it you can turn on/off the task notification.
+
+![new3](https://pp.vk.me/c629103/v629103046/2e71/TSpJlbDWqk0.jpg)
+
+![new2](https://pp.vk.me/c629103/v629103046/2e67/zCMWMDycaXc.jpg)
+
+5. Confirm and you will navigate to the list with the first task! Now you can turn on/off notifications(just click on the alarm. If the task is not actual anymore, you will be informed) or mark your task as done(using checkboxes).
+
+![list1](https://pp.vk.me/c629103/v629103046/2e5d/kZHFOmVY1ZQ.jpg)
+
+![list2](https://pp.vk.me/c629103/v629103046/2e7b/zLJWy6gCHDY.jpg)
+
+![list3](https://pp.vk.me/c629103/v629103046/2e05/MX5llktslGg.jpg)
+
+6. You can delete notes using swipe-to-dismiss on the list item.
+
+![delete](https://pp.vk.me/c629103/v629103046/2e8f/OKpiEV4W_aw.jpg)
+
+![deleted](https://pp.vk.me/c629103/v629103046/2e85/btd1BuhWh5Q.jpg)
+
+7. Enjoy! :3
