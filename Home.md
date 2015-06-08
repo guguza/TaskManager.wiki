@@ -10,7 +10,7 @@ This app is a good choice for you, if You:
 
 Soo, if you are interested, you can find a short overview of the TaskManager.
 
-**## Authorization**
+**Authorization**
 You have to create an account, which will make your notes visible only to you. So nobody would be able to get acces to your personal data. Besides, in future it would be able to use synchronized list of notes from multiple devices.
 
 ![login](https://pp.vk.me/c629103/v629103046/2e37/s2MixBJupfo.jpg)
@@ -25,9 +25,11 @@ Choose "+" in the toolbar to **add new task**.
 
 ![new1](https://pp.vk.me/c629103/v629103046/2e23/G64BajXgrOw.jpg)
 
-**Fill in** the fields "Название" and "Текст". Then **pick up date and time **(choose calendar from the toolbar). After it you can **turn on/off** the task notification.
+**Fill in** the fields "Название" and "Текст". Then **pick up date and time** (choose calendar from the toolbar). After it you can **turn on/off** the task notification.
 
-![new3](https://pp.vk.me/c629103/v629103046/2e71/TSpJlbDWqk0.jpg)![new2](https://pp.vk.me/c629103/v629103046/2e67/zCMWMDycaXc.jpg)
+![new3](https://pp.vk.me/c629103/v629103046/2e71/TSpJlbDWqk0.jpg)
+
+![new2](https://pp.vk.me/c629103/v629103046/2e67/zCMWMDycaXc.jpg)
 
 **Confirm** and you will navigate to the list with the first task! Now you can **turn on/off notifications** (just click on the alarm. If the task is not actual anymore, you will be informed) or **mark your task as done**(using checkboxes).
 
