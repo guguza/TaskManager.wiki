@@ -1,6 +1,6 @@
 Welcome to the TaskManager wiki!
 
-This app is a good choice for you, if You:
+This app is a good choice, if You:
 * an ambitious person with high goals;
 * have a good deal of tasks and plans and want to manage them easily;
 * want your notes to be secure and private;
